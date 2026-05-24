@@ -1,0 +1,1 @@
+BASE_URL= "https://www2.hm.com/en_in/index.html?srsltid=AfmBOoqkHY8TLP3JAgWDPzO3D9jQ-UlOuDEvtDuAmRFwp6s0e0qHN462"
